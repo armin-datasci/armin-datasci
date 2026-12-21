@@ -2,7 +2,7 @@
 
 **Computer Engineer | Data Analyst | Data Science Enthusiast**
 
-I turn raw data into actionable business insights through business understanding, data analysis, and tools such as Python, SQL, and Power BI. I enjoy building interactive dashboards to support data-driven decision-making and developing reliable machine learning models for real-world business problems.
+I apply data analysis skills on raw data to extract business insights for data-driven decision-making through business understanding, SQL queries and Python scripts and develop predictive models to serve business-oriented solutions.
 
 ## 🏆 Featured Project
 
