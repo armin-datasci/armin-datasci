@@ -1,6 +1,6 @@
 # Hello, I'm Armin 👋
 
-**Data Analysis and Data Science Enthusiast**
+**Computer Engineer | Data Analyst | Data Science Enthusiast**
 
 I turn raw data into actionable business insights through business understanding, data analysis, and tools such as Python, SQL, and Power BI. I enjoy building interactive dashboards to support data-driven decision-making and developing reliable machine learning models for real-world business problems.
 
